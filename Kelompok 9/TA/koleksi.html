@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Koleksi — Anindia Hamzah Makeup Beauty</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body class="bg-black-primary">
+
+<div id="gold-particles" class="fixed inset-0 pointer-events-none z-[1] overflow-hidden"></div>
+
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50 h-[72px] flex items-center">
+  <div class="w-full max-w-[1280px] mx-auto px-6 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-3">
+      <img src="images/logo-anindia-hamzah.jpeg" alt="Anindia Hamzah" class="h-10 w-10 rounded-full object-cover" />
+      <span class="font-playfair text-lg md:text-xl font-bold text-gold tracking-wide">ANINDIA HAMZAH</span>
+    </a>
+    <div class="hidden md:flex items-center gap-8">
+      <a href="index.html" class="nav-link font-inter text-[15px] font-medium tracking-[0.04em] text-warm-white hover:text-gold-light transition-colors">BERANDA</a>
+      <a href="koleksi.html" class="nav-link active font-inter text-[15px] font-medium tracking-[0.04em] text-gold">KOLEKSI</a>
+      <a href="tentang.html" class="nav-link font-inter text-[15px] font-medium tracking-[0.04em] text-warm-white hover:text-gold-light transition-colors">TENTANG</a>
+      <a href="kontak.html" class="nav-link font-inter text-[15px] font-medium tracking-[0.04em] text-warm-white hover:text-gold-light transition-colors">KONTAK</a>
+    </div>
+    <button id="menu-open" class="md:hidden text-gold p-2" aria-label="Open menu">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+    </button>
+  </div>
+</nav>
+
+<div id="mobile-menu" class="hidden fixed inset-0 bg-black-primary z-50 md:hidden">
+  <div class="flex flex-col h-full p-6">
+    <div class="flex justify-between items-center mb-10">
+      <span class="font-playfair text-lg font-bold text-gold">MENU</span>
+      <button id="menu-close" class="text-gold p-2" aria-label="Close menu">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    <div class="flex flex-col gap-6">
+      <a href="index.html" class="font-inter text-lg font-medium tracking-[0.04em] text-warm-white">BERANDA</a>
+      <a href="koleksi.html" class="font-inter text-lg font-medium tracking-[0.04em] text-gold">KOLEKSI</a>
+      <a href="tentang.html" class="font-inter text-lg font-medium tracking-[0.04em] text-warm-white">TENTANG</a>
+      <a href="kontak.html" class="font-inter text-lg font-medium tracking-[0.04em] text-warm-white">KONTAK</a>
+    </div>
+    <div class="mt-auto pt-6 border-t border-tertiary">
+      <p class="text-warm-muted text-sm">Anindia Hamzah Makeup Beauty</p>
+      <p class="text-gold-muted text-xs mt-1">Keindahan Tradisi, Sentuhan Modern</p>
+    </div>
+  </div>
+</div>
+
+<main class="bg-black-primary min-h-screen pt-[72px]">
+  <section class="py-16 md:py-20 px-6 text-center">
+    <p class="font-inter text-xs md:text-sm font-medium tracking-[0.12em] text-gold-muted uppercase mb-3">KOLEKSI KAMI</p>
+    <h1 class="font-playfair text-4xl md:text-5xl lg:text-6xl font-bold text-gold">Katalog Lengkap</h1>
+    <div class="h-0.5 w-[60px] bg-gold mx-auto mt-5"></div>
+    <p class="font-inter text-base md:text-lg text-warm-muted mt-5 max-w-[640px] mx-auto leading-relaxed">Jelajahi koleksi makeup dan busana adat kami. Dari kebaya klasik hingga tata rias modern, semua dirancang untuk membuat Anda tampil memukau.</p>
+
+    <div class="flex flex-wrap justify-center gap-2 md:gap-3 mt-8 md:mt-10">
+      <button class="filter-btn filter-active font-inter text-sm font-medium px-5 md:px-6 py-2.5 rounded-full" data-category="Semua">Semua</button>
+      <button class="filter-btn font-inter text-sm font-medium px-5 md:px-6 py-2.5 rounded-full" data-category="Makeup">Makeup</button>
+      <button class="filter-btn font-inter text-sm font-medium px-5 md:px-6 py-2.5 rounded-full" data-category="Busana Adat">Busana Adat</button>
+      <button class="filter-btn font-inter text-sm font-medium px-5 md:px-6 py-2.5 rounded-full" data-category="Pernikahan">Pernikahan</button>
+      <button class="filter-btn font-inter text-sm font-medium px-5 md:px-6 py-2.5 rounded-full" data-category="Wisuda">Wisuda</button>
+    </div>
+  </section>
+
+  <section class="bg-black-secondary py-12 md:py-16 lg:py-[80px] px-6">
+    <div class="max-w-[1280px] mx-auto">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8" id="catalog-grid">
+
+        <div class="catalog-item bg-black-secondary border border-tertiary rounded-lg overflow-hidden" data-categories="Busana Adat,Pernikahan">
+          <div class="aspect-[4/3] overflow-hidden"><img src="images/pernikahan9.jpeg" alt="Kebaya Pengantin Modern" class="w-full h-full object-cover" /></div>
+          <div class="p-5 md:p-6">
+            <h3 class="font-playfair text-lg md:text-xl font-semibold text-warm-white mb-2">Kebaya bludru</h3>
+            <div class="flex flex-wrap gap-1.5 mb-3">
+              <span class="font-inter text-xs bg-black-tertiary text-gold-muted px-3 py-1 rounded-full">Busana Adat</span>
+              <span class="font-inter text-xs bg-black-tertiary text-gold-muted px-3 py-1 rounded-full">Pernikahan</span>
+            </div>
+            <p class="font-inter text-sm text-warm-muted mb-3 line-clamp-2">MakeUP,hairdo,busana,roncean melati</p>
+            <div class="flex items-center justify-between">
+              <p class="font-inter text-base font-semibold text-gold-light">Mulai dari Rp2.000.000</p>
+              <span class="font-inter text-xs text-gold-muted">Sewa: 3 hari</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-item bg-black-secondary border border-tertiary rounded-lg overflow-hidden" data-categories="Makeup,Pernikahan">
+          <div class="aspect-[4/3] overflow-hidden"><img src="images/sunda1.jpeg" alt="Bridal Makeup Full Package" class="w-full h-full object-cover" /></div>
+          <div class="p-5 md:p-6">
+            <h3 class="font-playfair text-lg md:text-xl font-semibold text-warm-white mb-2">Engagement</h3>
+            <div class="flex flex-wrap gap-1.5 mb-3">
+              <span class="font-inter text-xs bg-black-tertiary text-gold-muted px-3 py-1 rounded-full">Makeup</span>
+              <span class="font-inter text-xs bg-black-tertiary text-gold-muted px-3 py-1 rounded-full">Pernikahan</span>
+            </div>
+            <p class="font-inter text-xs text-warm-muted mb-3 line-clamp-2">Makeup,kebaya,softlen + tempat cicin (sewa),hijabdo,dekorasi,foto 1 roll(40 lembar),kuku palsu</p>
+            <div class="flex items-center justify-between">
+              <p class="font-inter text-base font-semibold text-gold-light">Mulai dari Rp1.350.000</p>
+              <span class="font-inter text-xs text-gold-muted">Durasi: 4 jam</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-item bg-black-secondary border border-tertiary rounded-lg overflow-hidden" data-categories="Busana Adat,Wisuda">
+          <div class="aspect-[4/3] overflow-hidden"><img src="images/Wisuda-kebaya.jpeg" alt="Kebaya Wisuda Klasik" class="w-full h-full object-cover" /></div>
+          <div class="p-5 md:p-6">
+            <h3 class="font-playfair text-lg md:text-xl font-semibold text-warm-white mb-2">Kebaya Wisuda Modifikasi</h3>
+            <div class="flex flex-wrap gap-1.5 mb-3">
+              <span class="font-inter text-xs bg-black-tertiary text-gold-muted px-3 py-1 rounded-full">Busana Adat</span>
+              <span class="font-inter text-xs bg-black-tertiary text-gold-muted px-3 py-1 rounded-full">Wisuda</span>
+            </div>
+            <p class="font-inter text-sm text-warm-muted mb-3 line-clamp-2">Kebaya wisuda berbagai warna dengan kain batik</p>
+            <div class="flex items-center justify-between">
+              <p class="font-inter text-base font-semibold text-gold-light">Mulai dari Rp250.000</p>
+              <span class="font-inter text-xs text-gold-muted">Sewa: 2 hari</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-item bg-black-secondary border border-tertiary rounded-lg overflow-hidden" data-categories="Makeup,Wisuda">
+          <div class="aspect-[4/3] overflow-hidden"><img src="images/Wisuda-cumlaude.jpeg" alt="Wisuda Makeup Natural" class="w-full h-full object-cover" /></div>
+          <div class="p-5 md:p-6">
+            <h3 class="font-playfair text-lg md:text-xl font-semibold text-warm-white mb-2">Wisuda Makeup Natural</h3>
+            <div class="flex flex-wrap gap-1.5 mb-3">
+              <span class="font-inter text-xs bg-black-tertiary text-gold-muted px-3 py-1 rounded-full">Makeup</span>
+              <span class="font-inter text-xs bg-black-tertiary text-gold-muted px-3 py-1 rounded-full">Wisuda</span>
+            </div>
+            <p class="font-inter text-sm text-warm-muted mb-3 line-clamp-2">Makeup flowes & hijabdo</p>
+            <div class="flex items-center justify-between">
+              <p class="font-inter text-base font-semibold text-gold-light">Mulai dari Rp250.000</p>
+              <span class="font-inter text-xs text-gold-muted">Durasi: 2 jam</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-item bg-black-secondary border border-tertiary rounded-lg overflow-hidden" data-categories="Busana Adat,Pernikahan">
+          <div class="aspect-[4/3] overflow-hidden"><img src="images/pernikahan5.jpeg" alt="Beskap Pengantin Jawa" class="w-full h-full object-cover" /></div>
+          <div class="p-5 md:p-6">
+            <h3 class="font-playfair text-lg md:text-xl font-semibold text-warm-white mb-2">Paket Ramah Tamah Solo Putri Dodot Modifikasi</h3>
+            <div class="flex flex-wrap gap-1.5 mb-3">
+              <span class="font-inter text-xs bg-black-tertiary text-gold-muted px-3 py-1 rounded-full">Busana Adat</span>
+              <span class="font-inter text-xs bg-black-tertiary text-gold-muted px-3 py-1 rounded-full">Pernikahan</span>
+            </div>
+            <p class="font-inter text-xs text-warm-muted mb-3 line-clamp-2">MakeUP,hairdo,Aksesoris + roncean melati,pranatacara + cuculampah(Sebagai pemandu upacara adat)</p>
+            <div class="flex items-center justify-between">
+              <p class="font-inter text-base font-semibold text-gold-light">Mulai dari Rp6.500.000</p>
+              <span class="font-inter text-xs text-gold-muted">Sewa: 2 hari</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-item bg-black-secondary border border-tertiary rounded-lg overflow-hidden" data-categories="Busana Adat,Pernikahan">
+          <div class="aspect-[4/3] overflow-hidden"><img src="images/pernikahan.jpeg" alt="Paket Couple Adat" class="w-full h-full object-cover" /></div>
+          <div class="p-5 md:p-6">
+            <h3 class="font-playfair text-lg md:text-xl font-semibold text-warm-white mb-2">Paket Akad Sunda siger</h3>
+            <div class="flex flex-wrap gap-1.5 mb-3">
+              <span class="font-inter text-xs bg-black-tertiary text-gold-muted px-3 py-1 rounded-full">Busana Adat</span>
+              <span class="font-inter text-xs bg-black-tertiary text-gold-muted px-3 py-1 rounded-full">Pernikahan</span>
+            </div>
+            <p class="font-inter text-[11px] text-warm-muted mb-3 line-clamp-2">Makeup,busana akad,ACC CPW,dekor luar 6mtr,kursi 150,meja 4
+              ,diesel 2hari 1malam free roncean melati,softlens,henna tempel</p>
+            <div class="flex items-center justify-between">
+              <p class="font-inter text-base font-semibold text-gold-light">Mulai dari Rp1.500.000</p>
+              <span class="font-inter text-xs text-gold-muted">Sewa: 2 hari</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-item bg-black-secondary border border-tertiary rounded-lg overflow-hidden" data-categories="Busana Adat">
+          <div class="aspect-[4/3] overflow-hidden"><img src="images/Adat.jpeg" alt="Kebaya Bali Ceremony" class="w-full h-full object-cover" /></div>
+          <div class="p-5 md:p-6">
+            <h3 class="font-playfair text-lg md:text-xl font-semibold text-warm-white mb-2">Jogja Putri & Solo Basahan</h3>
+            <div class="flex flex-wrap gap-1.5 mb-3">
+              <span class="font-inter text-xs bg-black-tertiary text-gold-muted px-3 py-1 rounded-full">Busana Adat</span>
+            </div>
+            <p class="font-inter text-sm text-warm-muted mb-3 line-clamp-2">Jogja putri kebaya bludru hitam & solo basahan full melati roncean asli</p>
+            <div class="flex items-center justify-between">
+              <p class="font-inter text-base font-semibold text-gold-light">Mulai dari Rp2.000.000</p>
+              <span class="font-inter text-xs text-gold-muted">Sewa: 2 hari</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-item bg-black-secondary border border-tertiary rounded-lg overflow-hidden" data-categories="Makeup,Pernikahan">
+          <div class="aspect-[4/3] overflow-hidden"><img src="images/edit2.jpeg" alt="Engagement Makeup" class="w-full h-full object-cover" /></div>
+          <div class="p-5 md:p-6">
+            <h3 class="font-playfair text-lg md:text-xl font-semibold text-warm-white mb-2">Prewed Makeup</h3>
+            <div class="flex flex-wrap gap-1.5 mb-3">
+              <span class="font-inter text-xs bg-black-tertiary text-gold-muted px-3 py-1 rounded-full">Makeup</span>
+              <span class="font-inter text-xs bg-black-tertiary text-gold-muted px-3 py-1 rounded-full">Pernikahan</span>
+            </div>
+            <p class="font-inter text-sm text-warm-muted mb-3 line-clamp-2">Makeup prewed, gaun Bridal dan hairdo</p>
+            <div class="flex items-center justify-between">
+              <p class="font-inter text-base font-semibold text-gold-light">Mulai dari Rp500.000</p>
+              <span class="font-inter text-xs text-gold-muted">Durasi: 3 jam</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-item bg-black-secondary border border-tertiary rounded-lg overflow-hidden" data-categories="Busana Adat">
+          <div class="aspect-[4/3] overflow-hidden"><img src="images/sewa3.jpeg" alt="Songket Padang Premium" class="w-full h-full object-cover" /></div>
+          <div class="p-5 md:p-6">
+            <h3 class="font-playfair text-lg md:text-xl font-semibold text-warm-white mb-2">Busana anak bali Modifikasi</h3>
+            <div class="flex flex-wrap gap-1.5 mb-3">
+              <span class="font-inter text-xs bg-black-tertiary text-gold-muted px-3 py-1 rounded-full">Busana Adat</span>
+              <span class="font-inter text-xs bg-black-tertiary text-gold-muted px-3 py-1 rounded-full"></span>
+            </div>
+            <p class="font-inter text-sm text-warm-muted mb-3 line-clamp-2">Busana adat dengan aksesoris dan makeup</p>
+            <div class="flex items-center justify-between">
+              <p class="font-inter text-base font-semibold text-gold-light">Mulai dari Rp200.000</p>
+              <span class="font-inter text-xs text-gold-muted">Sewa: 2 hari</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-item bg-black-secondary border border-tertiary rounded-lg overflow-hidden" data-categories="Makeup,Pernikahan">
+          <div class="aspect-[4/3] overflow-hidden"><img src="images/pernikahan2.jpeg" alt="Party Makeup & Hairdo" class="w-full h-full object-cover" /></div>
+          <div class="p-5 md:p-6">
+            <h3 class="font-playfair text-lg md:text-xl font-semibold text-warm-white mb-2">Party Makeup &amp; Hairdo</h3>
+            <div class="flex flex-wrap gap-1.5 mb-3">
+              <span class="font-inter text-xs bg-black-tertiary text-gold-muted px-3 py-1 rounded-full">Makeup</span>
+            </div>
+            <p class="font-inter text-sm text-warm-muted mb-3 line-clamp-2">Makeup pesta glamor dengan hairdo styling</p>
+            <div class="flex items-center justify-between">
+              <p class="font-inter text-base font-semibold text-gold-light">Mulai dari Rp400.000</p>
+              <span class="font-inter text-xs text-gold-muted">Durasi: 2.5 jam</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-item bg-black-secondary border border-tertiary rounded-lg overflow-hidden" data-categories="Busana Adat">
+          <div class="aspect-[4/3] overflow-hidden"><img src="images/Sewa-kebaya.jpeg" alt="Aksesoris Siger Sunda" class="w-full h-full object-cover" /></div>
+          <div class="p-5 md:p-6">
+            <h3 class="font-playfair text-lg md:text-xl font-semibold text-warm-white mb-2">Kebaya bludru wisuda</h3>
+            <div class="flex flex-wrap gap-1.5 mb-3">
+              <span class="font-inter text-xs bg-black-tertiary text-gold-muted px-3 py-1 rounded-full">Busana Adat</span>
+            </div>
+            <p class="font-inter text-sm text-warm-muted mb-3 line-clamp-2">MakeUP,sunggar,busana</p>
+            <div class="flex items-center justify-between">
+              <p class="font-inter text-base font-semibold text-gold-light">Mulai dari Rp200.000</p>
+              <span class="font-inter text-xs text-gold-muted">Sewa: 2 hari</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-item bg-black-secondary border border-tertiary rounded-lg overflow-hidden" data-categories="Makeup,Pernikahan">
+          <div class="aspect-[4/3] overflow-hidden"><img src="images/bali.jpeg" alt="Family Makeup Package" class="w-full h-full object-cover" /></div>
+          <div class="p-5 md:p-6">
+            <h3 class="font-playfair text-lg md:text-xl font-semibold text-warm-white mb-2">Dodot alit</h3>
+            <div class="flex flex-wrap gap-1.5 mb-3">
+              <span class="font-inter text-xs bg-black-tertiary text-gold-muted px-3 py-1 rounded-full">Makeup</span>
+              <span class="font-inter text-xs bg-black-tertiary text-gold-muted px-3 py-1 rounded-full">Pernikahan</span>
+            </div>
+            <p class="font-inter text-sm text-warm-muted mb-3 line-clamp-2">Biasa untuk Terima tamu (Pengiring Manten)</p>
+            <div class="flex items-center justify-between">
+              <p class="font-inter text-base font-semibold text-gold-light">Mulai dari Rp2.000.000</p>
+              <span class="font-inter text-xs text-gold-muted">Durasi: 6 jam</span>
+            </div>
+          </div>
+        </div>
+
+         <div class="catalog-item bg-black-secondary border border-tertiary rounded-lg overflow-hidden" data-categories="Busana Adat">
+          <div class="aspect-[4/3] overflow-hidden"><img src="images/sewa.jpeg" alt="Family Makeup Package" class="w-full h-full object-cover" /></div>
+          <div class="p-5 md:p-6">
+            <h3 class="font-playfair text-lg md:text-xl font-semibold text-warm-white mb-2">Angkatan Laut</h3>
+            <div class="flex flex-wrap gap-1.5 mb-3">
+              <span class="font-inter text-xs bg-black-tertiary text-gold-muted px-3 py-1 rounded-full">Busana</span>
+            </div>
+            <p class="font-inter text-sm text-warm-muted mb-3 line-clamp-2">Full kostum angkatan laut anak</p>
+            <div class="flex items-center justify-between">
+              <p class="font-inter text-base font-semibold text-gold-light">Mulai dari Rp50.000</p>
+              <span class="font-inter text-xs text-gold-muted">sewa: 3 jam</span>
+            </div>
+          </div>
+        </div>
+
+         <div class="catalog-item bg-black-secondary border border-tertiary rounded-lg overflow-hidden" data-categories="Busana Adat">
+          <div class="aspect-[4/3] overflow-hidden"><img src="images/sewa-adat.jpeg" alt="Family Makeup Package" class="w-full h-full object-cover" /></div>
+          <div class="p-5 md:p-6">
+            <h3 class="font-playfair text-lg md:text-xl font-semibold text-warm-white mb-2">Busana adat jawa anak</h3>
+            <div class="flex flex-wrap gap-1.5 mb-3">
+              <span class="font-inter text-xs bg-black-tertiary text-gold-muted px-3 py-1 rounded-full">Busana adat</span>
+            </div>
+            <p class="font-inter text-sm text-warm-muted mb-3 line-clamp-2">Full busana adat</p>
+            <div class="flex items-center justify-between">
+              <p class="font-inter text-base font-semibold text-gold-light">Mulai dari Rp100.000</p>
+              <span class="font-inter text-xs text-gold-muted">sewa: 3 jam</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-item bg-black-secondary border border-tertiary rounded-lg overflow-hidden" data-categories="Makeup,Pernikahan">
+          <div class="aspect-[4/3] overflow-hidden"><img src="images/satuset.jpeg" alt="Satu set" class="w-full h-full object-cover" /></div>
+          <div class="p-5 md:p-6">
+            <h3 class="font-playfair text-lg md:text-xl font-semibold text-warm-white mb-2">Satu set busana paket resepsi hijab Modifikasi</h3>
+            <div class="flex flex-wrap gap-1.5 mb-3">
+              <span class="font-inter text-xs bg-black-tertiary text-gold-muted px-3 py-1 rounded-full">Makeup</span>
+              <span class="font-inter text-xs bg-black-tertiary text-gold-muted px-3 py-1 rounded-full">Pernikahan</span>
+            </div>
+            <p class="font-inter text-sm text-warm-muted mb-3 line-clamp-2">Makeup,aksesoris dan hairdo</p>
+            <div class="flex items-center justify-between">
+              <p class="font-inter text-base font-semibold text-gold-light">Mulai dari Rp2.000.000</p>
+              <span class="font-inter text-xs text-gold-muted">Durasi: 6 jam</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-item bg-black-secondary border border-tertiary rounded-lg overflow-hidden" data-categories="Makeup,Pernikahan">
+          <div class="aspect-[4/3] overflow-hidden"><img src="images/prewed.jpeg" alt="prewed Package" class="w-full h-full object-cover" /></div>
+          <div class="p-5 md:p-6">
+            <h3 class="font-playfair text-lg md:text-xl font-semibold text-warm-white mb-2">Busana Prewedding</h3>
+            <div class="flex flex-wrap gap-1.5 mb-3">
+              <span class="font-inter text-xs bg-black-tertiary text-gold-muted px-3 py-1 rounded-full">Makeup</span>
+              <span class="font-inter text-xs bg-black-tertiary text-gold-muted px-3 py-1 rounded-full">Pernikahan</span>
+            </div>
+            <p class="font-inter text-sm text-warm-muted mb-3 line-clamp-2">Sepasang busana,hijabdo,makeup</p>
+            <div class="flex items-center justify-between">
+              <p class="font-inter text-base font-semibold text-gold-light">Mulai dari Rp1.500.000</p>
+              <span class="font-inter text-xs text-gold-muted">Durasi: 6 jam</span>
+            </div>
+          </div>
+        </div>
+
+         <div class="catalog-item bg-black-secondary border border-tertiary rounded-lg overflow-hidden" data-categories="Makeup,Pernikahan">
+          <div class="aspect-[4/3] overflow-hidden"><img src="images/prewed-jawa.jpeg" alt="prewed jawa Package" class="w-full h-full object-cover" /></div>
+          <div class="p-5 md:p-6">
+            <h3 class="font-playfair text-lg md:text-xl font-semibold text-warm-white mb-2">Busana Prewedding jawa</h3>
+            <div class="flex flex-wrap gap-1.5 mb-3">
+              <span class="font-inter text-xs bg-black-tertiary text-gold-muted px-3 py-1 rounded-full">Makeup</span>
+              <span class="font-inter text-xs bg-black-tertiary text-gold-muted px-3 py-1 rounded-full">Pernikahan</span>
+            </div>
+            <p class="font-inter text-sm text-warm-muted mb-3 line-clamp-2">Sepasang busana,hijabdo,makeup</p>
+            <div class="flex items-center justify-between">
+              <p class="font-inter text-base font-semibold text-gold-light">Mulai dari Rp1.000.000</p>
+              <span class="font-inter text-xs text-gold-muted">Durasi: 6 jam</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div id="empty-state" class="hidden text-center py-16">
+        <p class="font-inter text-lg text-warm-muted">Tidak ada item dalam kategori ini.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="bg-black-secondary border-t border-tertiary">
+  <div class="max-w-[1280px] mx-auto px-6 py-16 md:py-20">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8">
+      <div>
+        <div class="flex items-center gap-3 mb-4">
+          <img src="images/logo-anindia-hamzah.jpeg" alt="Anindia Hamzah" class="h-12 w-12 rounded-full object-cover" />
+          <div>
+            <h4 class="font-playfair text-base font-bold text-gold">Anindia Hamzah</h4>
+            <p class="text-gold-muted text-xs">Makeup Beauty</p>
+          </div>
+        </div>
+        <p class="text-warm-muted text-sm leading-relaxed">Keindahan Tradisi, Sentuhan Modern. Layanan makeup profesional dan penyewaan busana adat untuk momen istimewa Anda.</p>
+      </div>
+      <div>
+        <h4 class="font-inter text-sm font-semibold text-warm-white uppercase tracking-wider mb-4">Tautan Cepat</h4>
+        <ul class="space-y-2.5">
+          <li><a href="index.html" class="text-warm-muted text-sm hover:text-gold-light transition-colors">Beranda</a></li>
+          <li><a href="koleksi.html" class="text-warm-muted text-sm hover:text-gold-light transition-colors">Koleksi</a></li>
+          <li><a href="tentang.html" class="text-warm-muted text-sm hover:text-gold-light transition-colors">Tentang</a></li>
+          <li><a href="kontak.html" class="text-warm-muted text-sm hover:text-gold-light transition-colors">Kontak</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-inter text-sm font-semibold text-warm-white uppercase tracking-wider mb-4">Layanan</h4>
+        <ul class="space-y-2.5">
+          <li><span class="text-warm-muted text-sm">Makeup Pengantin</span></li>
+          <li><span class="text-warm-muted text-sm">Sewa Busana Adat</span></li>
+          <li><span class="text-warm-muted text-sm">Makeup Wisuda</span></li>
+          <li><span class="text-warm-muted text-sm">Konsultasi Gaya</span></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-inter text-sm font-semibold text-warm-white uppercase tracking-wider mb-4">Kontak Kami</h4>
+        <div class="space-y-3">
+          <p class="text-warm-muted text-sm">Gg. 1 Gotong Royong No.49, Bendan, Kec. Pekalongan Bar., Kota Pekalongan, Jawa Tengah 51119</p>
+          <p class="text-warm-muted text-sm">+62 852-9292-9686</p>
+          <p class="text-warm-muted text-sm">@anindiahamzah</p>
+          <p class="text-warm-muted text-sm">hello@anindiahamzah.id</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="border-t border-tertiary">
+    <div class="max-w-[1280px] mx-auto px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p class="text-gold-muted text-xs text-center sm:text-left">&copy; 2026 Anindia Hamzah Makeup Beauty. All rights reserved.</p>
+      <div class="flex items-center gap-4">
+        <a href="https://instagram.com/anindiahamzah" target="_blank" rel="noopener noreferrer" class="text-gold-muted hover:text-gold transition-colors">Instagram</a>
+        <a href="mailto:hello@anindiahamzah.id" class="text-gold-muted hover:text-gold transition-colors">Email</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
